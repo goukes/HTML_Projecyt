@@ -1,0 +1,2150 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-container {
+        padding: 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        z-index: 10;
+        position: relative;
+      }
+      .title {
+        font-size: 72px;
+        font-weight: 700;
+        margin-bottom: 24px;
+        background: linear-gradient(90deg, #f8fafc, #2563eb);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        line-height: 1.2;
+      }
+      .subtitle {
+        font-size: 36px;
+        font-weight: 400;
+        margin-bottom: 48px;
+        color: #64748b;
+      }
+      .background-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0.15;
+        object-fit: cover;
+        z-index: 1;
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+        z-index: 20;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754570787148_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3BvcnRmb2xpb19leGFtcGxlMQ.jpg?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ1NzA3ODcxNDhfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM0J2Y25SbWIyeHBiMTlsZUdGdGNHeGxNUS5qcGc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xNTYwLGhfMTU2MC9mb3JtYXQsd2VicCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=QP0HnHbwx1xWhicSr9uCuaUhRiq1NITCVCAXIECBRrhx8d49xPBdPasrlltDv2F0fISJHdWguLJDAnlt6XLdV0UbvVAKZsTZ80R21C3B7-xbOYJgVvCN5XEa5LBcBvDoyQ2I~BTDZNHJt6gmesqhiTUToyZXEYGVIsqL1GccO2G~ph04evOuWlzKixhxIIe7sCePyN7QSkVxPaUMiUjzh2U1jVwN2w~5RBZ4mvAdYAZ4hRfsRqv8uqBL7ht0-rSqoqlZzz~F7hor4qBzhKXxxcqAlEYh8uxkvTrAj8Z-tdRayk~4r73yFQF5Csow9ywhFtSk4oGRaR2rB9MnAeZegQ__" alt="Portfolio Background" class="background-image">
+      <div class="content-container">
+        <h1 class="title">Abdallah Mohammed Elmahdy</h1>
+        <h2 class="subtitle">Portfolio Application Showcase</h2>
+        <div class="mt-12">
+          <p class="text-xl text-gray-300">A Modern Full-Stack Developer Portfolio</p>
+        </div>
+      </div>
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .skill-tag {
+        display: inline-block;
+        padding: 6px 12px;
+        background-color: rgba(37, 99, 235, 0.2);
+        color: #2563eb;
+        border-radius: 4px;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      .profile-image-container {
+        width: 450px;
+        height: 450px;
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+      .profile-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">About the Developer</h1>
+        
+        <div class="flex mt-8">
+          <div class="w-1/2 pr-12">
+            <p class="text-xl mb-6">
+              Abdallah Mohammed Elmahdy is a passionate full-stack developer with expertise in modern web technologies, mobile development, and database management.
+            </p>
+            
+            <div class="mb-8">
+              <h3 class="text-lg font-semibold mb-3 text-gray-300">Key Expertise Areas:</h3>
+              <div>
+                <span class="skill-tag">Frontend Development</span>
+                <span class="skill-tag">Backend Development</span>
+                <span class="skill-tag">Database Management</span>
+                <span class="skill-tag">Mobile Development</span>
+                <span class="skill-tag">UI/UX Design</span>
+              </div>
+            </div>
+            
+            <div class="mb-8">
+              <h3 class="text-lg font-semibold mb-3 text-gray-300">Professional Background:</h3>
+              <ul class="list-disc pl-5 text-gray-300">
+                <li class="mb-2">3+ years of professional development experience</li>
+                <li class="mb-2">50+ completed projects across various domains</li>
+                <li class="mb-2">Expertise in 10+ modern technologies</li>
+                <li class="mb-2">Specializes in creating scalable, efficient solutions</li>
+              </ul>
+            </div>
+            
+            <div>
+              <h3 class="text-lg font-semibold mb-3 text-gray-300">Education:</h3>
+              <p class="text-gray-300">Bachelor of Computer Science with honors, specialized in software engineering and web development.</p>
+            </div>
+          </div>
+          
+          <div class="w-1/2 flex justify-center items-center">
+            <div class="profile-image-container">
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754570816210_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3BvcnRmb2xpb19leGFtcGxlMg.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ1NzA4MTYyMTBfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM0J2Y25SbWIyeHBiMTlsZUdGdGNHeGxNZy5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xNTYwLGhfMTU2MC9mb3JtYXQsd2VicCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=gOAk059FHqrS9aLPpw2Tn5iiIUd5Fa9HLL3mLmnT6OIX1yigbgmNdnCkk7NakdnFtIL07fAIkoMH3QbR6-B30xCHh18gF9Kxi~zIAGsH27XhVE70RUiZIY~SiSymHq02M12WKSb89WAtEM3Cwe36T7-tO2ZyrzJ1dVP-zceoSIvw61~lU48gVLXbi3L5aWb2bW62rzURIXulEJbI9slGUH~QwkLLgYhKy0M8SkXqr~1eDvWaMwAn1da50Zr~0f3Bw-vfms-ZgvS78ZIkI1t829Yp~kYc~osrRLL6Haz5fKpGvIIFiyS1ZPe57~jvwp7W9ABGXctCFiLlqmwMPAzkjw__" alt="Abdallah Mohammed Elmahdy" class="profile-image">
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .feature-icon {
+        font-size: 36px;
+        color: #2563eb;
+        margin-bottom: 16px;
+      }
+      .feature-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: #f8fafc;
+      }
+      .feature-box {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 24px;
+        height: 100%;
+        border-left: 4px solid #2563eb;
+      }
+      .tech-tag {
+        display: inline-block;
+        padding: 6px 12px;
+        background-color: rgba(37, 99, 235, 0.2);
+        color: #2563eb;
+        border-radius: 4px;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .app-image-container {
+        width: 100%;
+        height: 300px;
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        margin-bottom: 30px;
+      }
+      .app-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Application Overview</h1>
+        
+        <div class="app-image-container">
+          <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754570816210_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3BvcnRmb2xpb19leGFtcGxlMg.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ1NzA4MTYyMTBfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM0J2Y25SbWIyeHBiMTlsZUdGdGNHeGxNZy5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xNTYwLGhfMTU2MC9mb3JtYXQsd2VicCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=gOAk059FHqrS9aLPpw2Tn5iiIUd5Fa9HLL3mLmnT6OIX1yigbgmNdnCkk7NakdnFtIL07fAIkoMH3QbR6-B30xCHh18gF9Kxi~zIAGsH27XhVE70RUiZIY~SiSymHq02M12WKSb89WAtEM3Cwe36T7-tO2ZyrzJ1dVP-zceoSIvw61~lU48gVLXbi3L5aWb2bW62rzURIXulEJbI9slGUH~QwkLLgYhKy0M8SkXqr~1eDvWaMwAn1da50Zr~0f3Bw-vfms-ZgvS78ZIkI1t829Yp~kYc~osrRLL6Haz5fKpGvIIFiyS1ZPe57~jvwp7W9ABGXctCFiLlqmwMPAzkjw__" alt="Portfolio Application" class="app-image">
+        </div>
+        
+        <div class="flex mt-6 space-x-6">
+          <div class="w-1/3">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="fas fa-bullseye"></i>
+              </div>
+              <h3 class="feature-title">Purpose & Goals</h3>
+              <p class="text-gray-300">
+                A comprehensive portfolio application showcasing Abdallah's skills, projects, and professional experience to potential employers and clients.
+              </p>
+            </div>
+          </div>
+          
+          <div class="w-1/3">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="fas fa-star"></i>
+              </div>
+              <h3 class="feature-title">Key Features</h3>
+              <ul class="text-gray-300 list-disc pl-5">
+                <li>Responsive design for all devices</li>
+                <li>Light/dark mode toggle</li>
+                <li>User authentication system</li>
+                <li>Contact form with validation</li>
+                <li>Project showcase with filtering</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="w-1/3">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3 class="feature-title">Technology Stack</h3>
+              <div class="mt-2">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Flask</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">JWT Auth</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .tech-feature {
+        margin-bottom: 24px;
+        padding-left: 20px;
+        border-left: 3px solid #2563eb;
+      }
+      .tech-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #f8fafc;
+      }
+      .tech-logo {
+        max-width: 180px;
+        max-height: 180px;
+        margin-bottom: 30px;
+        filter: drop-shadow(0 0 10px rgba(37, 99, 235, 0.3));
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .tech-stack-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Frontend Technologies</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <div class="tech-feature">
+              <h3 class="tech-title">React.js Implementation</h3>
+              <p class="text-gray-300">
+                Modern React application built with functional components and hooks. Leverages context API for state management and React Router for navigation.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">UI/UX with Tailwind CSS</h3>
+              <p class="text-gray-300">
+                Utility-first CSS framework for rapid UI development. Custom components with consistent styling and modern design principles.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">Light/Dark Mode Toggle</h3>
+              <p class="text-gray-300">
+                Theme context implementation with localStorage persistence. Smooth transitions between themes with CSS variables.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">Responsive Design</h3>
+              <p class="text-gray-300">
+                Mobile-first approach ensuring optimal display across all devices. Flexible layouts with Tailwind's responsive utilities.
+              </p>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="tech-stack-container">
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656287064_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3JlYWN0X2xvZ28.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYyODcwNjRfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM0psWVdOMFgyeHZaMjgucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=kQryZPr3HkJe2QptqpOVpf4nOXBBsXyYz6VU859uzEkwZjJT1HwqWXJIsRv7s1MzHB3nKMP-jiqA3afYWov32hKHAzCKgZuASFmAxsVT1l3iYyXEaIZbIzvWTncXqE4oP4JiGKFi~Kfhrs4zAcn8EJ~Vj8tIoQ90ErtGzjHf~c3JD9~ty98lfDlcLvL~bf4eyVbEo1s2KfLI9RrNjI10nabQimlK~BM~wwKb1-Li45VPauhkOS9M61Jt8ljmDOKoG27fkOR5Bhich1tioj5jseKnZPwKFe19lWS09jJPHxBwyNudJAATxIx8wGZu0dPESA4l3rOqJCGUZUzrzZXyTg__" alt="React.js Logo" class="tech-logo">
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656287064_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3RhaWx3aW5kX2xvZ28.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYyODcwNjRfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM1JoYVd4M2FXNWtYMnh2WjI4LnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE1NjAsaF8xNTYwL2Zvcm1hdCx3ZWJwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=WU~mrv7g38s~hF-QEdgIiZuQH063GRoqW2c00uzEW5~uLDdyXe0gjdSwVfbw4CgUrxhlAkj76cz8a7TGbyL8A19ZWtbYncUSt2cGAfUX9YBfb1IVR-TlpITzL6~6H1L~q1VGqabXfvCVJ~QpScW-J9z8D4QlniSG5vJOvP5CLMAezmet1TAxFaeyS2FfeRNLPz3mCcdFj66eJnhzLTC2k~WYDc-hKkxQnY9vBdpDWycq6iFy5NAmIuVkT30Dg-KXL5-CPOUSqKrkmyZld8Cf6hCRJ39GLteTR~esKmS5F2AOexblDaZdifQyZlLgY61RP4o4qlfq3FHcOMh3s12KAw__" alt="Tailwind CSS Logo" class="tech-logo">
+              
+              <div class="mt-4 text-center">
+                <h4 class="text-lg font-semibold mb-3 text-gray-300">Frontend Architecture</h4>
+                <ul class="text-gray-300 text-left">
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Components (reusable UI elements)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Pages (route-specific views)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Contexts (state management)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Hooks (custom logic)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Utils (helper functions)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .tech-feature {
+        margin-bottom: 24px;
+        padding-left: 20px;
+        border-left: 3px solid #2563eb;
+      }
+      .tech-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #f8fafc;
+      }
+      .tech-logo {
+        max-width: 180px;
+        max-height: 180px;
+        margin-bottom: 30px;
+        filter: drop-shadow(0 0 10px rgba(37, 99, 235, 0.3));
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .tech-stack-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Frontend Technologies</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <div class="tech-feature">
+              <h3 class="tech-title">React.js Implementation</h3>
+              <p class="text-gray-300">
+                Modern React application built with functional components and hooks. Leverages context API for state management and React Router for navigation.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">UI/UX with Tailwind CSS</h3>
+              <p class="text-gray-300">
+                Utility-first CSS framework for rapid UI development. Custom components with consistent styling and modern design principles.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">Light/Dark Mode Toggle</h3>
+              <p class="text-gray-300">
+                Theme context implementation with localStorage persistence. Smooth transitions between themes with CSS variables.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">Responsive Design</h3>
+              <p class="text-gray-300">
+                Mobile-first approach ensuring optimal display across all devices. Flexible layouts with Tailwind's responsive utilities.
+              </p>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="tech-stack-container">
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656287064_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3JlYWN0X2xvZ28.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYyODcwNjRfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM0psWVdOMFgyeHZaMjgucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=kQryZPr3HkJe2QptqpOVpf4nOXBBsXyYz6VU859uzEkwZjJT1HwqWXJIsRv7s1MzHB3nKMP-jiqA3afYWov32hKHAzCKgZuASFmAxsVT1l3iYyXEaIZbIzvWTncXqE4oP4JiGKFi~Kfhrs4zAcn8EJ~Vj8tIoQ90ErtGzjHf~c3JD9~ty98lfDlcLvL~bf4eyVbEo1s2KfLI9RrNjI10nabQimlK~BM~wwKb1-Li45VPauhkOS9M61Jt8ljmDOKoG27fkOR5Bhich1tioj5jseKnZPwKFe19lWS09jJPHxBwyNudJAATxIx8wGZu0dPESA4l3rOqJCGUZUzrzZXyTg__" alt="React.js Logo" class="tech-logo">
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656287064_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3RhaWx3aW5kX2xvZ28.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYyODcwNjRfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM1JoYVd4M2FXNWtYMnh2WjI4LnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE1NjAsaF8xNTYwL2Zvcm1hdCx3ZWJwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=WU~mrv7g38s~hF-QEdgIiZuQH063GRoqW2c00uzEW5~uLDdyXe0gjdSwVfbw4CgUrxhlAkj76cz8a7TGbyL8A19ZWtbYncUSt2cGAfUX9YBfb1IVR-TlpITzL6~6H1L~q1VGqabXfvCVJ~QpScW-J9z8D4QlniSG5vJOvP5CLMAezmet1TAxFaeyS2FfeRNLPz3mCcdFj66eJnhzLTC2k~WYDc-hKkxQnY9vBdpDWycq6iFy5NAmIuVkT30Dg-KXL5-CPOUSqKrkmyZld8Cf6hCRJ39GLteTR~esKmS5F2AOexblDaZdifQyZlLgY61RP4o4qlfq3FHcOMh3s12KAw__" alt="Tailwind CSS Logo" class="tech-logo">
+              
+              <div class="mt-4 text-center">
+                <h4 class="text-lg font-semibold mb-3 text-gray-300">Frontend Architecture</h4>
+                <ul class="text-gray-300 text-left">
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Components (reusable UI elements)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Pages (route-specific views)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Contexts (state management)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Hooks (custom logic)</li>
+                  <li class="mb-2"><i class="fas fa-folder-open text-blue-500 mr-2"></i> Utils (helper functions)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .tech-feature {
+        margin-bottom: 24px;
+        padding-left: 20px;
+        border-left: 3px solid #2563eb;
+      }
+      .tech-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #f8fafc;
+      }
+      .tech-logo {
+        max-width: 160px;
+        max-height: 120px;
+        margin: 15px;
+        filter: drop-shadow(0 0 10px rgba(37, 99, 235, 0.3));
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .tech-stack-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+      }
+      .api-endpoint {
+        background-color: rgba(37, 99, 235, 0.2);
+        border-radius: 4px;
+        padding: 6px 12px;
+        margin-bottom: 8px;
+        font-family: 'Courier New', monospace;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Backend Technologies</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <div class="tech-feature">
+              <h3 class="tech-title">Flask API Architecture</h3>
+              <p class="text-gray-300">
+                RESTful API built with Flask framework providing secure endpoints for the frontend. Modular structure with blueprints for scalability.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">Database Solutions</h3>
+              <p class="text-gray-300">
+                Dual database approach with MongoDB for flexible document storage and MySQL for relational data. SQLAlchemy ORM for database interactions.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">Authentication System</h3>
+              <p class="text-gray-300">
+                JWT-based authentication with secure token management. Password hashing with bcrypt and role-based access control.
+              </p>
+            </div>
+            
+            <div class="tech-feature">
+              <h3 class="tech-title">Key API Endpoints</h3>
+              <div class="mt-3">
+                <div class="api-endpoint"><span class="text-blue-400">POST</span> /api/auth/register</div>
+                <div class="api-endpoint"><span class="text-blue-400">POST</span> /api/auth/login</div>
+                <div class="api-endpoint"><span class="text-blue-400">POST</span> /api/contact</div>
+                <div class="api-endpoint"><span class="text-blue-400">GET</span> /api/portfolio/projects</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="tech-stack-container">
+              <div class="flex flex-wrap justify-center">
+                <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656348469_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2ZsYXNrX2xvZ28.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzNDg0NjlfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMlpzWVhOclgyeHZaMjgucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=mlHt5lPwaqlPecPiZxneqqof3434eeB2xrcnj-qGuvcr-DnuXg8Zhu9DEGRXkQcsUKTrLv2pLU7v2FDUTZiirOxrK0oGdi5GOhJIaaJND~FTtl3zGiw0dj67WF~qRTffz0Zyp9N9MuELzIQQzvjWTZzkobBML5Ybal9LfMDLOGC1kYrbWv1dTQLiz49H7gSxzXsJoizOiZxGE9DxDTZUjF3wHpyYX2RrIO1K5zWYH-lxaaSSEH7YTIkyCoVA4C2UuxQAjq7DTCVzRLkkJaZsHNxMUhSyBTL48jsKnLwP1vfQwzWoPlYP1nTdPV5MskjgQ9RN3ptAGdKKxyg66bhJQA__" alt="Flask Logo" class="tech-logo">
+                <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656348469_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL25vZGVqc19sb2dv.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzNDg0NjlfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMjV2WkdWcWMxOXNiMmR2LnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE1NjAsaF8xNTYwL2Zvcm1hdCx3ZWJwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=RrNPZ135ZtK-YIZrlPC~geKKpNu6A9ACAgZmZdXTZ1P01XLf5GOc4zrKdzf12diu4s0OdscfQOrEXntZWQX3F8Jw1ufWnV0nVvFteLIvkIialtgGqyx0XUDLL6of8VXxt964kJkR3tNHmU4JroDZR0y2izaBt2S0IDgzmBdDpDSiS6ubVecwdo-na6t~ng8wSBDxNwZUaot3rJADnj7oKNNo5jEKfBvULaz8TKIXBS3Y9ml4j96w5T7dYMjrQQe1AH12qZmqaKNdqAnnxL1hcBI~8sph6pBd-Qs0aH61NfeCIbOb7KJC3NrecwjAcZyD7HjNgawbYQG6~gsQtccGXQ__" alt="Node.js Logo" class="tech-logo">
+              </div>
+              
+              <div class="flex flex-wrap justify-center">
+                <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656348469_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL21vbmdvZGJfbG9nbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzNDg0NjlfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMjF2Ym1kdlpHSmZiRzluYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=aM60d9e6kOf79iRBDUXNSA9QQj-TWlNurM7Z9VCafjN90rH45vrfA46A4ir~Bu7OLmSn6eypHirwJv-R2fAG0tdMfZEE4nFfnQGEmRPPKRyoN0a8RS7uSLnIeSafKFgmOQS3NUT2oJJdLLU2ggcaV-~qztw9KDNjxFmeJSUu1cyH3pmPdV0l2IHHgMxlRIc-IqzyCoQLk2GWCcpceNuEeKYup3oAC2q0UK-eEz~TWghb4~Zg52t52~pECQ~SkePF3leQ8dQqRlByHjDwOQ933FeLJdRDxaN~q9fw3ApHtLjobJiZbvy7f3yQATYs1M29I8lj5UlT4kq21kPOOGfTpA__" alt="MongoDB Logo" class="tech-logo">
+                <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656348469_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL215c3FsX2xvZ28.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzNDg0NjlfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMjE1YzNGc1gyeHZaMjgucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=TIejoMyC16XdLuamW1sNgZLO0Y6NevWWmcDWX2TqmOU09lJfv6VjW~nVFChpvwbDxejBpwNwlOjeLIwuRrledTcbiMon-fTHeJqtBo-MG8oUyNB~rHfiJbDQReXGpDq4aEhHt~BxBwUF57UX93aFFHozX9-LRJkqTkFP3vplHIaKfebXNmNXZm94e8Umn8lPKClVAXVQbOlz~6FvR4hNsiVr1hlQbvI1BPvWW~lKrGpHG-EzYCr5Lc1L0LFe9mUW4H~RlzMt2BMWL7UvDBaM5HtDuXF~8fjfyr6XjunEfjbrbOw2olp0HYZZBpG4VBpwYcpBi7tQ5qz2ezYgw5P9fQ__" alt="MySQL Logo" class="tech-logo">
+              </div>
+              
+              <div class="mt-4 text-center">
+                <h4 class="text-lg font-semibold mb-3 text-gray-300">Backend Architecture</h4>
+                <ul class="text-gray-300 text-left">
+                  <li class="mb-2"><i class="fas fa-layer-group text-blue-500 mr-2"></i> API Layer (RESTful endpoints)</li>
+                  <li class="mb-2"><i class="fas fa-layer-group text-blue-500 mr-2"></i> Service Layer (business logic)</li>
+                  <li class="mb-2"><i class="fas fa-layer-group text-blue-500 mr-2"></i> Data Access Layer (ORM)</li>
+                  <li class="mb-2"><i class="fas fa-layer-group text-blue-500 mr-2"></i> Database Layer (MongoDB/MySQL)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .feature-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 24px;
+      }
+      .feature-icon {
+        font-size: 24px;
+        color: #2563eb;
+        margin-right: 16px;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 50%;
+        flex-shrink: 0;
+      }
+      .feature-content {
+        flex-grow: 1;
+      }
+      .feature-title {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #f8fafc;
+      }
+      .feature-image {
+        width: 100%;
+        max-height: 450px;
+        object-fit: contain;
+        border-radius: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .image-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 20px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Key Features Showcase</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-home"></i>
+              </div>
+              <div class="feature-content">
+                <h3 class="feature-title">Home Page</h3>
+                <p class="text-gray-300">
+                  Modern hero section with animated elements, skills overview, and project highlights. Engaging call-to-action buttons for improved user experience.
+                </p>
+              </div>
+            </div>
+            
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-certificate"></i>
+              </div>
+              <div class="feature-content">
+                <h3 class="feature-title">Qualifications Page</h3>
+                <p class="text-gray-300">
+                  Interactive skills showcase with categorized technology expertise. Professional experience timeline and education details with visual elements.
+                </p>
+              </div>
+            </div>
+            
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="feature-content">
+                <h3 class="feature-title">Contact Form</h3>
+                <p class="text-gray-300">
+                  Fully functional contact form with real-time validation. Backend integration for message storage and email notifications. Success/error feedback for users.
+                </p>
+              </div>
+            </div>
+            
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <div class="feature-content">
+                <h3 class="feature-title">Authentication System</h3>
+                <p class="text-gray-300">
+                  Secure JWT-based authentication with login and signup functionality. Password hashing with bcrypt and protected routes for authorized access.
+                </p>
+              </div>
+            </div>
+            
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-moon"></i>
+              </div>
+              <div class="feature-content">
+                <h3 class="feature-title">Light/Dark Mode</h3>
+                <p class="text-gray-300">
+                  Seamless theme switching with persistent user preference. Carefully designed color schemes for both modes ensuring optimal readability and aesthetics.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="image-container">
+              <h3 class="text-center text-lg font-semibold mb-6 text-gray-300">Light/Dark Mode Toggle</h3>
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656349331_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2RhcmtfbGlnaHRfbW9kZQ.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzNDkzMzFfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMlJoY210ZmJHbG5hSFJmYlc5a1pRLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE1NjAsaF8xNTYwL2Zvcm1hdCx3ZWJwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=cpbS62eBOrkqxR6~pqhyliKcRcn~bHJZB0Co9t98ipLq675qUVjbQGgWc9L7gKgyQ7k0kSeUxu4arJVVHCJJ2DRUHYl39rYt3vXq~Xd03RO3ZU-hTOOQAYDumfEOD3c~-Yk~KGYNCa7Y2YGF8DMAcFaS2F~hZz3Sll8eWm-ONBxOxVKbA7omG6MeChLBiSWYnXFYjeB8Bu1GV70mRgEcvXxqPx0XxPKFNGid3SGELa~a7YGwLBmdJTYW~WPBC~u1-YH~Qkb~aH9IgFU96EV~2ZlBxGPGUZIxqUdZEhr6LAfDPgYTUf5HUt3HHLaIDoR-jBT7EFW4Z3I3mpxUf4Yo1g__" alt="Light/Dark Mode Toggle" class="feature-image">
+              <p class="text-center mt-6 text-gray-400">
+                The portfolio application features a seamless theme switching system that enhances user experience across all pages.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .highlight-item {
+        margin-bottom: 24px;
+        display: flex;
+        align-items: flex-start;
+      }
+      .highlight-icon {
+        font-size: 24px;
+        color: #2563eb;
+        margin-right: 16px;
+        min-width: 24px;
+        text-align: center;
+      }
+      .highlight-content {
+        flex: 1;
+      }
+      .highlight-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #f8fafc;
+      }
+      .code-block {
+        background-color: rgba(15, 23, 42, 0.8);
+        border-radius: 6px;
+        padding: 12px;
+        font-family: 'Courier New', monospace;
+        font-size: 14px;
+        color: #94a3b8;
+        border-left: 3px solid #2563eb;
+        margin-top: 8px;
+        overflow-x: auto;
+      }
+      .code-keyword {
+        color: #2563eb;
+      }
+      .code-string {
+        color: #10b981;
+      }
+      .code-comment {
+        color: #64748b;
+      }
+      .responsive-image {
+        width: 100%;
+        max-height: 400px;
+        object-fit: contain;
+        border-radius: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Technical Highlights</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <div class="highlight-content">
+                <h3 class="highlight-title">Code Quality & Organization</h3>
+                <p class="text-gray-300">
+                  Clean, modular code with consistent naming conventions and proper documentation. Component-based architecture for maximum reusability.
+                </p>
+                <div class="code-block">
+                  <span class="code-comment">// Example of clean component structure</span><br>
+                  <span class="code-keyword">const</span> ThemeToggle = () => {<br>
+                  &nbsp;&nbsp;<span class="code-keyword">const</span> { theme, toggleTheme } = <span class="code-keyword">useContext</span>(ThemeContext);<br>
+                  &nbsp;&nbsp;<span class="code-keyword">return</span> (<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;button onClick={toggleTheme}&gt;<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{theme === <span class="code-string">'dark'</span> ? <span class="code-string">'☀️'</span> : <span class="code-string">'🌙'</span>}<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&lt;/button&gt;<br>
+                  &nbsp;&nbsp;);<br>
+                  };
+                </div>
+              </div>
+            </div>
+            
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <i class="fas fa-bolt"></i>
+              </div>
+              <div class="highlight-content">
+                <h3 class="highlight-title">Performance Optimizations</h3>
+                <p class="text-gray-300">
+                  Lazy loading of components, optimized bundle size, and efficient database queries. Proper caching strategies for improved load times.
+                </p>
+              </div>
+            </div>
+            
+            <div class="highlight-item">
+              <div class="highlight-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <div class="highlight-content">
+                <h3 class="highlight-title">Security Features</h3>
+                <p class="text-gray-300">
+                  JWT authentication with secure token handling. Password hashing with bcrypt. Input validation and sanitization to prevent XSS and injection attacks.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="mb-6">
+              <h3 class="highlight-title">Responsive Design Implementation</h3>
+              <p class="text-gray-300 mb-4">
+                Mobile-first approach with Tailwind's responsive utilities. Flexible layouts that adapt to any screen size, from mobile devices to large desktop monitors.
+              </p>
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656350420_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3Jlc3BvbnNpdmVfZGVzaWdu.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzNTA0MjBfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM0psYzNCdmJuTnBkbVZmWkdWemFXZHUucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Z2kYNH7gkRKeFlJ5zo0emuV08uLMoSRZsmQH~R-8nD7CBA5c-OfUEczxvUPPOfcm-FEkbvv6UG9vdqhiPyRKYdPlLVYZrGAP7bYKB~PvOYTTyzXErSA2v8yK~9JjRQmcKd3~0DcPeY7qxMKr6dyVfClm4FxNTJbZwfHoauGfmAVU1D0aL0fx7JxnVNyu6i5U3MAGDcLv0EGXaSk0XnNRGM5J7k9isjEfplN0PFOdUs8XFiyk8hTd4N5uGthizS1tthpypDs8xjK4u7m8U5S2L-5e5oMh5ynFyFtalB882Qykk4kYZSKzv2b4DLoVexoQ5x86UvncOP2eH2uMfN~M1w__" alt="Responsive Design" class="responsive-image">
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .process-step {
+        margin-bottom: 20px;
+        padding-left: 20px;
+        border-left: 3px solid #2563eb;
+      }
+      .process-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #f8fafc;
+      }
+      .workflow-image {
+        width: 100%;
+        max-height: 400px;
+        object-fit: contain;
+        border-radius: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .timeline {
+        position: relative;
+        margin-top: 30px;
+        padding-top: 20px;
+      }
+      .timeline-line {
+        position: absolute;
+        top: 0;
+        left: 20px;
+        width: 3px;
+        height: 100%;
+        background-color: rgba(37, 99, 235, 0.3);
+      }
+      .timeline-item {
+        position: relative;
+        padding-left: 50px;
+        margin-bottom: 20px;
+      }
+      .timeline-dot {
+        position: absolute;
+        left: 11px;
+        top: 5px;
+        width: 20px;
+        height: 20px;
+        background-color: #2563eb;
+        border-radius: 50%;
+      }
+      .timeline-date {
+        font-size: 14px;
+        color: #64748b;
+        margin-bottom: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Development Process</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <p class="text-xl mb-6">
+              The portfolio application was developed using an agile methodology with iterative development cycles and continuous feedback.
+            </p>
+            
+            <div class="process-step">
+              <h3 class="process-title">Methodology</h3>
+              <p class="text-gray-300">
+                Agile development approach with sprint planning, daily stand-ups, and regular reviews to ensure quality and timely delivery.
+              </p>
+            </div>
+            
+            <div class="process-step">
+              <h3 class="process-title">Tools & Practices</h3>
+              <p class="text-gray-300">
+                Version control with Git, CI/CD pipeline for automated testing and deployment, code reviews, and documentation.
+              </p>
+            </div>
+            
+            <div class="timeline">
+              <div class="timeline-line"></div>
+              
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Week 1</div>
+                <div class="text-gray-300">Requirements gathering and planning</div>
+              </div>
+              
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Week 2</div>
+                <div class="text-gray-300">UI/UX design and prototyping</div>
+              </div>
+              
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Week 3-4</div>
+                <div class="text-gray-300">Frontend and backend development</div>
+              </div>
+              
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Week 5</div>
+                <div class="text-gray-300">Testing, refinement, and deployment</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-1/2 flex flex-col justify-center">
+            <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656351897_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2RldmVsb3BtZW50X3dvcmtmbG93.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzNTE4OTdfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMlJsZG1Wc2IzQnRaVzUwWDNkdmNtdG1iRzkzLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE1NjAsaF8xNTYwL2Zvcm1hdCx3ZWJwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=YAZdmyM~tib6epLKePA09KqnKi1547gH5rOb~JneUl2~CWCFRHElaZMHsdtYiwiQo0fo1oST9Lr-tOCYHOe-w8eeuDhM9TRSTioYdoIqT-01vXZBmGyS7mJi1ljqKLVCPFkyksJPEJ8SPy201Tz8z8bN16zjCzDmqtEeP1G0iqXPtBCPqyqNrPJCYJ2b4tOFoauilWHUjVXCo4dJYrsj9nL-YQzxqgAs02Sv4VYfMezsklxfN3OzDBCpJDIgcAlyiX2eVrNFr1Is33vbsOpm8x~DOUPEpfJ9ZnKEJqO1-jas8QXjyNf5c2b8ZaCZYnMKeIixSkwq2LvbA3ZhurfdBg__" alt="Development Workflow" class="workflow-image">
+            
+            <div class="mt-8 bg-opacity-10 bg-blue-500 p-4 rounded-lg">
+              <h4 class="text-lg font-semibold mb-3 text-gray-300">Key Achievements</h4>
+              <ul class="text-gray-300">
+                <li class="mb-2"><i class="fas fa-check-circle text-blue-500 mr-2"></i> Completed development within planned timeline</li>
+                <li class="mb-2"><i class="fas fa-check-circle text-blue-500 mr-2"></i> Successfully implemented all core features</li>
+                <li class="mb-2"><i class="fas fa-check-circle text-blue-500 mr-2"></i> Optimized performance for all devices</li>
+                <li><i class="fas fa-check-circle text-blue-500 mr-2"></i> Achieved clean, maintainable code structure</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .achievement-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .achievement-icon {
+        width: 40px;
+        height: 40px;
+        background-color: rgba(37, 99, 235, 0.2);
+        color: #2563eb;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 16px;
+        flex-shrink: 0;
+      }
+      .demo-image-container {
+        width: 100%;
+        height: 400px;
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        margin-bottom: 24px;
+      }
+      .demo-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .live-link {
+        display: inline-block;
+        background-color: #2563eb;
+        color: #f8fafc;
+        padding: 12px 24px;
+        border-radius: 6px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+      .live-link:hover {
+        background-color: #1d4ed8;
+        transform: translateY(-2px);
+      }
+      .metric-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+      .metric-title {
+        font-size: 16px;
+        color: #64748b;
+        margin-bottom: 8px;
+      }
+      .metric-value {
+        font-size: 24px;
+        font-weight: 700;
+        color: #f8fafc;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Demo & Results</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <h3 class="text-xl font-semibold mb-6 text-gray-300">Key Achievements</h3>
+            
+            <div class="achievement-item">
+              <div class="achievement-icon">
+                <i class="fas fa-check"></i>
+              </div>
+              <div>
+                <h4 class="text-lg font-medium text-gray-200">Fully Responsive Design</h4>
+                <p class="text-gray-400">Perfect display across all device sizes</p>
+              </div>
+            </div>
+            
+            <div class="achievement-item">
+              <div class="achievement-icon">
+                <i class="fas fa-check"></i>
+              </div>
+              <div>
+                <h4 class="text-lg font-medium text-gray-200">Complete Authentication System</h4>
+                <p class="text-gray-400">Secure login, registration, and user profiles</p>
+              </div>
+            </div>
+            
+            <div class="achievement-item">
+              <div class="achievement-icon">
+                <i class="fas fa-check"></i>
+              </div>
+              <div>
+                <h4 class="text-lg font-medium text-gray-200">Light/Dark Mode Toggle</h4>
+                <p class="text-gray-400">Seamless theme switching with persistence</p>
+              </div>
+            </div>
+            
+            <div class="achievement-item">
+              <div class="achievement-icon">
+                <i class="fas fa-check"></i>
+              </div>
+              <div>
+                <h4 class="text-lg font-medium text-gray-200">Working Contact Form</h4>
+                <p class="text-gray-400">Form validation and backend integration</p>
+              </div>
+            </div>
+            
+            <div class="flex mt-8 space-x-4">
+              <div class="metric-container w-1/2">
+                <p class="metric-title">Page Load Speed</p>
+                <p class="metric-value">0.8s</p>
+              </div>
+              <div class="metric-container w-1/2">
+                <p class="metric-title">Lighthouse Score</p>
+                <p class="metric-value">95+</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="demo-image-container">
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754570787148_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL3BvcnRmb2xpb19leGFtcGxlMQ.jpg?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ1NzA3ODcxNDhfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMM0J2Y25SbWIyeHBiMTlsZUdGdGNHeGxNUS5qcGc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xNTYwLGhfMTU2MC9mb3JtYXQsd2VicCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=QP0HnHbwx1xWhicSr9uCuaUhRiq1NITCVCAXIECBRrhx8d49xPBdPasrlltDv2F0fISJHdWguLJDAnlt6XLdV0UbvVAKZsTZ80R21C3B7-xbOYJgVvCN5XEa5LBcBvDoyQ2I~BTDZNHJt6gmesqhiTUToyZXEYGVIsqL1GccO2G~ph04evOuWlzKixhxIIe7sCePyN7QSkVxPaUMiUjzh2U1jVwN2w~5RBZ4mvAdYAZ4hRfsRqv8uqBL7ht0-rSqoqlZzz~F7hor4qBzhKXxxcqAlEYh8uxkvTrAj8Z-tdRayk~4r73yFQF5Csow9ywhFtSk4oGRaR2rB9MnAeZegQ__" alt="Portfolio Demo" class="demo-image">
+            </div>
+            
+            <div class="text-center">
+              <p class="text-gray-300 mb-4">Experience the live application</p>
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="live-link">
+                <i class="fas fa-external-link-alt mr-2"></i>
+                Visit Live Demo
+              </a>
+              <p class="text-gray-400 mt-4 text-sm">
+                Demo credentials: demo@example.com / demo123
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 24px;
+      }
+      .contact-icon {
+        width: 50px;
+        height: 50px;
+        background-color: rgba(37, 99, 235, 0.1);
+        color: #2563eb;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 20px;
+        font-size: 20px;
+        flex-shrink: 0;
+      }
+      .contact-content {
+        flex-grow: 1;
+      }
+      .contact-label {
+        font-size: 16px;
+        color: #64748b;
+        margin-bottom: 4px;
+      }
+      .contact-value {
+        font-size: 18px;
+        font-weight: 500;
+        color: #f8fafc;
+      }
+      .contact-image {
+        width: 100%;
+        max-height: 400px;
+        object-fit: contain;
+        border-radius: 8px;
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .cta-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 24px;
+        margin-top: 30px;
+        border-left: 4px solid #2563eb;
+      }
+      .cta-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: #f8fafc;
+      }
+      .social-links {
+        display: flex;
+        margin-top: 16px;
+      }
+      .social-link {
+        width: 40px;
+        height: 40px;
+        background-color: rgba(37, 99, 235, 0.2);
+        color: #2563eb;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 12px;
+        font-size: 18px;
+        transition: all 0.3s ease;
+      }
+      .social-link:hover {
+        background-color: #2563eb;
+        color: #f8fafc;
+        transform: translateY(-2px);
+      }
+      .image-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Contact Information</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Email</p>
+                <p class="contact-value">abdallah.elmahdy@example.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Phone</p>
+                <p class="contact-value">+1 (555) 123-4567</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Location</p>
+                <p class="contact-value">Cairo, Egypt</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-globe"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Website</p>
+                <p class="contact-value">www.abdallahmelmahdy.com</p>
+              </div>
+            </div>
+            
+            <div class="social-links">
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-dribbble"></i>
+              </a>
+            </div>
+            
+            <div class="cta-container">
+              <h3 class="cta-title">Let's Work Together</h3>
+              <p class="text-gray-300">
+                Interested in collaborating on a project? Looking for a skilled developer to join your team? Feel free to reach out to discuss opportunities.
+              </p>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="image-container">
+              <img src="/home/ubuntu/portfolio_presentation/images/contact_info.png" alt="Contact Information" class="contact-image">
+              <p class="text-center mt-6 text-gray-400">
+                Available for freelance projects and full-time opportunities
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      .content-container {
+        padding: 60px;
+        height: 100%;
+      }
+      .title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #2563eb;
+        position: relative;
+        display: inline-block;
+      }
+      .title:after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+        width: 60px;
+        height: 4px;
+        background-color: #2563eb;
+      }
+      .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 24px;
+      }
+      .contact-icon {
+        width: 50px;
+        height: 50px;
+        background-color: rgba(37, 99, 235, 0.1);
+        color: #2563eb;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 20px;
+        font-size: 20px;
+        flex-shrink: 0;
+      }
+      .contact-content {
+        flex-grow: 1;
+      }
+      .contact-label {
+        font-size: 16px;
+        color: #64748b;
+        margin-bottom: 4px;
+      }
+      .contact-value {
+        font-size: 18px;
+        font-weight: 500;
+        color: #f8fafc;
+      }
+      .contact-image {
+        width: 100%;
+        max-height: 400px;
+        object-fit: contain;
+        border-radius: 8px;
+      }
+      .logo {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        font-size: 24px;
+        font-weight: 700;
+        color: #2563eb;
+      }
+      .logo-text {
+        display: inline-block;
+        margin-left: 8px;
+        vertical-align: middle;
+      }
+      .logo-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: #2563eb;
+        color: #f8fafc;
+        border-radius: 50%;
+        font-weight: bold;
+        vertical-align: middle;
+      }
+      .cta-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 24px;
+        margin-top: 30px;
+        border-left: 4px solid #2563eb;
+      }
+      .cta-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: #f8fafc;
+      }
+      .social-links {
+        display: flex;
+        margin-top: 16px;
+      }
+      .social-link {
+        width: 40px;
+        height: 40px;
+        background-color: rgba(37, 99, 235, 0.2);
+        color: #2563eb;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 12px;
+        font-size: 18px;
+        transition: all 0.3s ease;
+      }
+      .social-link:hover {
+        background-color: #2563eb;
+        color: #f8fafc;
+        transform: translateY(-2px);
+      }
+      .image-container {
+        background-color: rgba(37, 99, 235, 0.1);
+        border-radius: 8px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="content-container">
+        <h1 class="title">Contact Information</h1>
+        
+        <div class="flex mt-6">
+          <div class="w-1/2 pr-12">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Email</p>
+                <p class="contact-value">abdallah.elmahdy@example.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Phone</p>
+                <p class="contact-value">+1 (555) 123-4567</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Location</p>
+                <p class="contact-value">Cairo, Egypt</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-globe"></i>
+              </div>
+              <div class="contact-content">
+                <p class="contact-label">Website</p>
+                <p class="contact-value">www.abdallahmelmahdy.com</p>
+              </div>
+            </div>
+            
+            <div class="social-links">
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://private-us-east-1.manuscdn.com/sessionFile/ZmHhQ0kVQVaL6XdJlUElcz/sandbox/slides_resource_i6o175x5qkrcxnojok1op-2729ff24-e2b-prod-aws_1754656391216_na1fn_L2hvbWUvdWJ1bnR1L3BvcnRmb2xpb19wcmVzZW50YXRpb24vaW1hZ2VzL2NvbnRhY3RfaW5mbw.png?x-oss-process=image/resize,w_1560,h_1560/format,webp&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvWm1IaFEwa1ZRVmFMNlhkSmxVRWxjei9zYW5kYm94L3NsaWRlc19yZXNvdXJjZV9pNm8xNzV4NXFrcmN4bm9qb2sxb3AtMjcyOWZmMjQtZTJiLXByb2QtYXdzXzE3NTQ2NTYzOTEyMTZfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwzQnZjblJtYjJ4cGIxOXdjbVZ6Wlc1MFlYUnBiMjR2YVcxaFoyVnpMMk52Ym5SaFkzUmZhVzVtYncucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTU2MCxoXzE1NjAvZm9ybWF0LHdlYnAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lz~W7lDtc6JSY-QVLRiuERLrTBBmmrWITw7RTiaQaXk-zRZ4HX~JLDpnwEnJogmlvDIQS0XhV0orFO20hVDw1qjwseFsPbescWDD535aOjytB~zEAbluIpeYrYl~MsOAirJ0bVwkn6idOrCBpJdR-LUSwdAS1uxiHIkoa~8G9AdnBWKCjbpWKJmAhYVWxA7Gk1lrwU82Npte2ZB1hz2a-k4np3ApuTx34d1nuFpTlXEFcaGHTESkiWMLSuV8IM605R79u90EEUs7P95UXupEsMaLhRK3PG8ducdLSLbfqoZe3lf26odBgnxvcvIZep5v6ZDY0Wf4rJ1aZN4rCx8mkA__" class="social-link">
+                <i class="fab fa-dribbble"></i>
+              </a>
+            </div>
+            
+            <div class="cta-container">
+              <h3 class="cta-title">Let's Work Together</h3>
+              <p class="text-gray-300">
+                Interested in collaborating on a project? Looking for a skilled developer to join your team? Feel free to reach out to discuss opportunities.
+              </p>
+            </div>
+          </div>
+          
+          <div class="w-1/2">
+            <div class="image-container">
+              <img src="/home/ubuntu/portfolio_presentation/images/contact_info.png" alt="Contact Information" class="contact-image">
+              <p class="text-center mt-6 text-gray-400">
+                Available for freelance projects and full-time opportunities
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="logo">
+        <span class="logo-icon">AE</span>
+        <span class="logo-text">Portfolio</span>
+      </div>
+    </div>
+  </body>
+</html>
